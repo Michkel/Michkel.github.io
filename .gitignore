@@ -1,0 +1,22 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+*.log
+
+# Agent local configs, MCP credentials, and transcripts
+.claude/settings.local.json
+.cursor/
+.codex/
+.mcp.json
+mcp.json
+*.jsonl
+**/.claude/settings.local.json
+**/.cursor/
+**/.codex/
+**/.mcp.json
+**/mcp.json
+**/*.jsonl
