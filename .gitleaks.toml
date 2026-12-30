@@ -1,0 +1,17 @@
+# Extends the default gitleaks rules.
+# The published Google Maps JavaScript API key is a browser key that must stay
+# in client HTML. Allowlist only that Maps script URL pattern so new secrets
+# still fail CI. Do not put secret values in this file.
+
+title = "Michkel.github.io gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Published Google Maps JavaScript API browser key in client HTML"
+regexTarget = "line"
+regexes = [
+  '''maps\.google\.com/maps/api/js\?key=''',
+  '''maps\.googleapis\.com/maps/api/js\?key=''',
+]
